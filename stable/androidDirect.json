@@ -1,0 +1,15 @@
+{
+  "target": "androidDirect",
+  "version": "1.0.0",
+  "buildNumber": 1,
+  "channel": "stable",
+  "changelog": [
+    "Connect your gallery or sign in to Immich with an email and password.",
+    "Check for signed updates from Profile and choose stable or beta releases."
+  ],
+  "publishedAtIso": "2026-12-28T06:12:30.346599+00:00",
+  "artifactUrl": "https://raw.githubusercontent.com/riya-gh2201/snapthikana-releases/main/stable/snapthikana-1.0.0-1-androidDirect.apk",
+  "artifactSha256": "0d4c2379e088ec89865bb5f916351531989be448f5e1a2d58c613c782e0311a9",
+  "contentPackVersion": 1,
+  "signatureBase64": "a3Brjs0XiLq8iVMHS/GueOAmtfEINceMdY8AMmTyiQYD9SmUAguCcd2BI97A6hNcyRzqt4SkAsLmFKTjKhZhCg=="
+}
